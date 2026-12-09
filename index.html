@@ -145,6 +145,8 @@ figcaption .tag{font-size:.6rem;margin-bottom:0}
 .bubble.show{opacity:1;transform:none}
 .bubble .who{font-size:.72rem;color:var(--fic);font-weight:700;letter-spacing:.08em}
 .bubble .say{font-family:var(--serif);font-size:1.05rem}
+[data-id="chat"] .bubble .say{font-size:clamp(.82rem,1.25vw,1.05rem);line-height:1.45}
+[data-id="chat"] .dlg{gap:.45rem}
 
 /* offer */
 .offer{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:1rem 1.6rem;margin:1.4rem 0}
@@ -539,14 +541,14 @@ kbd{border:1px solid var(--line);border-radius:4px;padding:0 .35em;font-family:u
 <section class="slide" data-id="chat" data-title="會前交談" data-chapter="第一幕｜你也是股東">
  <div class="wrap">
   <p class="act">第一幕｜會前交談</p>
-  <h2>開會前的走廊，大家都在低聲討論</h2>
-  <p><span class="tag t-fic">情境化虛構對話，非個案逐字引述</span></p>
+  <h2>走進股東大會：四種思考角度</h2>
+  <p><span class="tag t-fic">角色情境設定，非個案逐字引述</span></p>
   <div class="grid2">
    <div class="dlg" id="chat">
-    <div class="bubble"><div class="who">股東甲｜家族股東</div><div class="say">「這家公司是家族幾代人的心血。」</div></div>
-    <div class="bubble"><div class="who">股東乙｜家族股東</div><div class="say">「如果公司繼續衰退，我們還能等多久？」</div></div>
-    <div class="bubble"><div class="who">股東丙｜家族股東</div><div class="say">「如果不出售，公司準備怎麼改？」</div></div>
-    <div class="bubble"><div class="who">股東丁｜員工持股者</div><div class="say">「我在意的是，工廠和同事之後會怎麼樣。」</div></div>
+    <div class="bubble"><div class="who">第一個｜家族傳承派</div><div class="say">如果你選擇這個角色，你可能會認為：「這家公司是家族幾代人的心血，不能因為現在遇到困難，就輕易放棄。」你會特別重視家族控制權，以及企業能不能繼續傳承。</div></div>
+    <div class="bubble"><div class="who">第二個｜財務理性派</div><div class="say">你可能會先看公司的獲利、資本回報、收購條件及未來風險。你會問：「繼續持有這家公司，未來的回報值不值得承擔風險？」</div></div>
+    <div class="bubble"><div class="who">第三個｜改革行動派</div><div class="say">你可能認為，Clarks 雖然遇到問題，但品牌和公司基礎還在。只要找到合適的人、提出明確方案，公司仍然有改善的機會。</div></div>
+    <div class="bubble"><div class="who">第四個｜審慎觀察派</div><div class="say">你可能會覺得，現在資訊還不夠完整。應該先了解公司的價值、收購條件，以及不出售之後的改革計畫，再來做決定。</div></div>
     <div class="row noprint"><button class="btn ghost" id="chatNext">下一句</button><button class="btn ghost" id="chatAll">全部顯示</button></div>
    </div>
    <figure class="scene"><svg viewBox="0 0 640 360" role="img" aria-label="情境示意：深色會議室中的長桌、兩側座椅與桌上文件，上方吊燈"><defs><radialGradient id="lamp" cx="50%" cy="10%" r="70%"><stop offset="0" stop-color="#d8b46a" stop-opacity=".45"/><stop offset="1" stop-color="#070b14" stop-opacity="0"/></radialGradient><linearGradient id="tbl" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#5a3d29"/><stop offset="1" stop-color="#2e1f15"/></linearGradient></defs><rect width="640" height="360" fill="#0a0f1c"/><rect x="40" y="0" width="70" height="100" fill="#121d33" stroke="#b08a4f" stroke-opacity=".25"/><rect x="140" y="0" width="70" height="100" fill="#121d33" stroke="#b08a4f" stroke-opacity=".25"/><rect x="240" y="0" width="70" height="100" fill="#121d33" stroke="#b08a4f" stroke-opacity=".25"/><rect x="340" y="0" width="70" height="100" fill="#121d33" stroke="#b08a4f" stroke-opacity=".25"/><rect x="440" y="0" width="70" height="100" fill="#121d33" stroke="#b08a4f" stroke-opacity=".25"/><rect x="540" y="0" width="70" height="100" fill="#121d33" stroke="#b08a4f" stroke-opacity=".25"/><rect width="640" height="360" fill="url(#lamp)"/><line x1="320" y1="0" x2="320" y2="40" stroke="#b08a4f"/><ellipse cx="320" cy="46" rx="38" ry="9" fill="#d8b46a" opacity=".8"/><rect x="103" y="118" width="34" height="30" rx="6" fill="#1c2840" stroke="#b08a4f" stroke-opacity=".5"/><rect x="103" y="262" width="34" height="30" rx="6" fill="#1c2840" stroke="#b08a4f" stroke-opacity=".5"/><rect x="163" y="118" width="34" height="30" rx="6" fill="#1c2840" stroke="#b08a4f" stroke-opacity=".5"/><rect x="163" y="262" width="34" height="30" rx="6" fill="#1c2840" stroke="#b08a4f" stroke-opacity=".5"/><rect x="223" y="118" width="34" height="30" rx="6" fill="#1c2840" stroke="#b08a4f" stroke-opacity=".5"/><rect x="223" y="262" width="34" height="30" rx="6" fill="#1c2840" stroke="#b08a4f" stroke-opacity=".5"/><rect x="283" y="118" width="34" height="30" rx="6" fill="#1c2840" stroke="#b08a4f" stroke-opacity=".5"/><rect x="283" y="262" width="34" height="30" rx="6" fill="#1c2840" stroke="#b08a4f" stroke-opacity=".5"/><rect x="343" y="118" width="34" height="30" rx="6" fill="#1c2840" stroke="#b08a4f" stroke-opacity=".5"/><rect x="343" y="262" width="34" height="30" rx="6" fill="#1c2840" stroke="#b08a4f" stroke-opacity=".5"/><rect x="403" y="118" width="34" height="30" rx="6" fill="#1c2840" stroke="#b08a4f" stroke-opacity=".5"/><rect x="403" y="262" width="34" height="30" rx="6" fill="#1c2840" stroke="#b08a4f" stroke-opacity=".5"/><rect x="463" y="118" width="34" height="30" rx="6" fill="#1c2840" stroke="#b08a4f" stroke-opacity=".5"/><rect x="463" y="262" width="34" height="30" rx="6" fill="#1c2840" stroke="#b08a4f" stroke-opacity=".5"/><rect x="90" y="150" width="460" height="110" rx="55" fill="url(#tbl)" stroke="#d8b46a" stroke-opacity=".6"/><rect x="150" y="175" width="22" height="28" fill="#efdcae" opacity=".55" transform="rotate(-8 150 175)"/><rect x="260" y="220" width="22" height="28" fill="#efdcae" opacity=".55" transform="rotate(6 260 220)"/><rect x="330" y="172" width="22" height="28" fill="#efdcae" opacity=".55" transform="rotate(-4 330 172)"/><rect x="430" y="214" width="22" height="28" fill="#efdcae" opacity=".55" transform="rotate(9 430 214)"/><rect x="505" y="182" width="22" height="28" fill="#efdcae" opacity=".55" transform="rotate(-6 505 182)"/><rect x="40" y="150" width="34" height="110" rx="6" fill="#1c2840" stroke="#d8b46a"/><text x="320" y="340" text-anchor="middle" fill="#9aa3b2" font-size="13">情境示意｜非真實會場</text></svg><figcaption><span class="tag t-fic">情境示意圖</span>以向量圖形繪製的會議室，非真實會場、非 1993 年股東大會照片。</figcaption></figure>
